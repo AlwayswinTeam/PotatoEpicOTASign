@@ -1,15 +1,9 @@
 {
-    "schemaVersion":  1,
-    "version":  "57267118414848-v147219",
-    "hashOverrides":  {
-                          "f":  {
-
-                                },
-                          "i":  {
-
-                                }
-                      },
-    "fingerprintOverrides":  {
-
-                             }
+  "schemaVersion": 1,
+  "version": "57267118414848-v147383",
+  "hashOverrides": {
+    "f": {},
+    "i": {}
+  },
+  "fingerprintOverrides": {}
 }
