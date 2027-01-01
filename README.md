@@ -1,5 +1,7 @@
 # PotatoEpicOTASign
 
+[![Potato Epic Status](https://alwayswin.bsk10ww.cyou/pechangelog/badge.svg)](https://alwayswin.bsk10ww.cyou/pechangelog)
+
 Remote hot-update configuration for AlwaysWin's Potato Epic (`potatoepic`) Dypatch baseline and overrides.
 
 ## Files
